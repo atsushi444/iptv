@@ -55,3 +55,6 @@ https://wuso.me
 
 兔子先生
 - https://moso.monster/
+
+怪兽企画
+- https://sir.monster/
