@@ -66,4 +66,4 @@ https://pornogking.com
 - https://www.an9tv.org/index.html
 
 AV Jiali
-- https://avjiali.com/
+- https://avjiali.com/zh
