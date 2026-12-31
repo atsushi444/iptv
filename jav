@@ -23,4 +23,4 @@
 【ATLANTIS-H】ATHH（终止）
 【アパッチ】AP（终止）
 【S1】SNOS SONE（终止）SSIS（终止）SSNI（终止）SNIS（终止）SOE（终止）ONED（终止）ONE（终止）
-【GIGA】SPSG SPSF GIGP 
+【GIGA】SPSG SPSF SPSE GIGP THZA THPA TBW TBR（终止）TBBH（终止）TBB（终止）TAP（终止）TAG（终止）TAB（终止）STHP（终止）STAK（终止）THP（终止）TGGP（终止）TDP（终止）TDM（终止）TDD（终止）TDB（终止）TCN（终止）TCF（终止）TCB（终止）TBXX（终止）THO（终止）THMD（终止）THM（终止）THI（终止）THH（终止）TGS（终止）TGM（终止）TGL（终止）TGJ（终止）TGHR（终止）THZ（终止）THR（终止）ZOR（终止）ZMG（终止）ZHD（终止）ZASA（终止）ZAKZ（终止）TZZ（终止）TYRD（终止）TWG（终止）TVS（终止）TTRE（终止）TSY（终止）TSR（终止）TSGS（终止）TSB（终止）TRY（终止）TRT（终止）TRK（终止）TRH（终止）TRE（终止）TOR（终止）TNI（终止）TMS（终止）TMLZ（终止）TML（终止）TLZ（终止）TLP（终止）TLC（终止）TKV（终止）TKT（终止）TKGD（终止）TKG（终止）TKF（终止）TJT（终止）TJH（终止）
