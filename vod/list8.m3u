@@ -1,9 +1,9 @@
 #EXTM3U
-#EXTINF:-1 group-title="LTX" tvg-logo="",MIDA-886 
+#EXTINF:-1 group-title="LTX" tvg-logo="https://pics.dmm.co.jp/digital/video/mida00886/mida00886pl.jpg",MIDA-886 
 https://test.manyse.com/2612/MIDA-886-LTX/play.m3u8
-#EXTINF:-1 group-title="LTX" tvg-logo="",ADN-815
+#EXTINF:-1 group-title="LTX" tvg-logo="https://pics.dmm.co.jp/digital/video/adn00815/adn00815pl.jpg",ADN-815
 https://test.manyse.com/2612/ADN-815-LTX/play.m3u8
-#EXTINF:-1 group-title="LTX" tvg-logo="",ADN-825
+#EXTINF:-1 group-title="LTX" tvg-logo="https://pics.dmm.co.jp/digital/video/adn00825/adn00825pl.jpg",ADN-825
 https://test.manyse.com/2612/ADN-825-LTX/play.m3u8
 #EXTINF:-1 group-title="LTX" tvg-logo="",
 
@@ -17,35 +17,35 @@ https://test.manyse.com/2612/ADN-825-LTX/play.m3u8
 
 #EXTINF:-1 group-title="LTX" tvg-logo="",
 
-#EXTINF:-1 group-title="LTX" tvg-logo="",MIKR-127
+#EXTINF:-1 group-title="LTX" tvg-logo="https://pics.dmm.co.jp/digital/video/mikr00127/mikr00127pl.jpg",MIKR-127
 https://test.manyse.com/2611/MIKR-127-LTX/play.m3u8
-#EXTINF:-1 group-title="LTX" tvg-logo="",MIDA-864
+#EXTINF:-1 group-title="LTX" tvg-logo="https://pics.dmm.co.jp/digital/video/mida00864/mida00864pl.jpg",MIDA-864
 https://test.manyse.com/2611/MIDA-864-LTX/play.m3u8
-#EXTINF:-1 group-title="LTX" tvg-logo="",MIDA-847
+#EXTINF:-1 group-title="LTX" tvg-logo="https://pics.dmm.co.jp/digital/video/mida00847/mida00847pl.jpg",MIDA-847
 https://test.manyse.com/2611/MIDA-847-LTX/play.m3u8
-#EXTINF:-1 group-title="LTX" tvg-logo="",MIKR-133
+#EXTINF:-1 group-title="LTX" tvg-logo="https://pics.dmm.co.jp/digital/video/mikr00133/mikr00133pl.jpg",MIKR-133
 https://test.manyse.com/2611/MIKR-133-LTX/play.m3u8
-#EXTINF:-1 group-title="LTX" tvg-logo="",MIMK-295
+#EXTINF:-1 group-title="LTX" tvg-logo="https://pics.dmm.co.jp/digital/video/mimk00295/mimk00295pl.jpg",MIMK-295
 https://test.manyse.com/2611/MIMK-295-LTX/play.m3u8
-#EXTINF:-1 group-title="LTX" tvg-logo="",MNGS-087
+#EXTINF:-1 group-title="LTX" tvg-logo="https://pics.dmm.co.jp/digital/video/mngs00087/mngs00087pl.jpg",MNGS-087
 https://test.manyse.com/2611/MNGS-087-LTX/play.m3u8
-#EXTINF:-1 group-title="LTX" tvg-logo="",EBWH-389
+#EXTINF:-1 group-title="LTX" tvg-logo="https://pics.dmm.co.jp/digital/video/ebwh00389/ebwh00389pl.jpg",EBWH-389
 https://test.manyse.com/2611/EBWH-389-LTX/play.m3u8
-#EXTINF:-1 group-title="LTX" tvg-logo="",MIKR-134
+#EXTINF:-1 group-title="LTX" tvg-logo="https://pics.dmm.co.jp/digital/video/mikr00134/mikr00134pl.jpg",MIKR-134
 https://test.manyse.com/2611/MIKR-134-LTX/play.m3u8
-#EXTINF:-1 group-title="LTX" tvg-logo="",FPRE-249
+#EXTINF:-1 group-title="LTX" tvg-logo="https://pics.dmm.co.jp/digital/video/fpre00249/fpre00249pl.jpg",FPRE-249
 https://test.manyse.com/2611/FPRE-249-LTX/play.m3u8
-#EXTINF:-1 group-title="LTX" tvg-logo="",PPPE-454
+#EXTINF:-1 group-title="LTX" tvg-logo="https://pics.dmm.co.jp/digital/video/pppe00454/pppe00454pl.jpg",PPPE-454
 https://test.manyse.com/2611/PPPE-454-LTX/play.m3u8
-#EXTINF:-1 group-title="LTX" tvg-logo="",MUKD-593
+#EXTINF:-1 group-title="LTX" tvg-logo="https://pics.dmm.co.jp/digital/video/mukd00593/mukd00593pl.jpg",MUKD-593
 https://test.manyse.com/2611/MUKD-593-LTX/play.m3u8
-#EXTINF:-1 group-title="LTX" tvg-logo="",MVSD-710
+#EXTINF:-1 group-title="LTX" tvg-logo="https://pics.dmm.co.jp/digital/video/mvsd00710/mvsd00710pl.jpg",MVSD-710
 https://test.manyse.com/2611/MVSD-710-LTX/play.m3u8
-#EXTINF:-1 group-title="LTX" tvg-logo="",PPPE-460
+#EXTINF:-1 group-title="LTX" tvg-logo="https://pics.dmm.co.jp/digital/video/pppe00460/pppe00460pl.jpg",PPPE-460
 https://test.manyse.com/2611/PPPE-460-LTX/play.m3u8
-#EXTINF:-1 group-title="LTX" tvg-logo="",PPPE-457
+#EXTINF:-1 group-title="LTX" tvg-logo="https://pics.dmm.co.jp/digital/video/pppe00457/pppe00457pl.jpg",PPPE-457
 https://test.manyse.com/2611/PPPE-457-LTX/play.m3u8
-#EXTINF:-1 group-title="LTX" tvg-logo="",ZODY-001
+#EXTINF:-1 group-title="LTX" tvg-logo="https://awsimgsrc.dmm.co.jp/pics_dig/digital/video/zody00001/zody00001pl.jpg",ZODY-001
 https://test.manyse.com/2611/ZODY-001-LTX/play.m3u8
-#EXTINF:-1 group-title="LTX" tvg-logo="",PPPE-458
+#EXTINF:-1 group-title="LTX" tvg-logo="https://pics.dmm.co.jp/digital/video/pppe00458/pppe00458pl.jpg",PPPE-458
 https://test.manyse.com/2611/PPPE-458-LTX/play.m3u8
